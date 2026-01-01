@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMS - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="home-container">
+        <header>
+            <div class="logo"> 
+                <img src="saudia-logo.png" alt="Saudia Logo">
+            </div>
+            <nav>
+                <a href="index.html" class="active">HOME</a>
+                <a href="#">FLIGHTS</a>
+                <a href="login.html">LOGIN</a>
+            </nav>
+            <div class="header-text">
+                <h1>Welcome to SAMS</h1>
+                <p>Your Airline Management System</p>
+            </div>
+        </header>
+
+        <main>
+            <!-- Grid Buttons -->
+            <section class="grid-buttons">
+                <button>Flight Information</button>
+                <button>Manage Booking</button>
+                <button>Check-in Status</button>
+                <button>Staff Access</button>
+            </section>
+
+            <!-- Announcements Section -->
+            <section class="updates-section">
+                <button class="updates-header" onclick="toggleUpdates()">
+                    Announcements / Travel Updates
+                </button>
+                <div class="updates" id="updatesList">
+                    <p>No updates at the moment.</p>
+                </div>
+
+                <div class="footer-links-under">
+                    <a href="#">Contact Information</a>
+                    <a href="#">Accessibility Statement</a>
+                    <a href="#">Copyright</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="social-media">
+                <a href="#">Instagram</a>
+                <a href="#">X</a>
+                <a href="#">YouTube</a>
+                <a href="#">WhatsApp</a>
+                <p>© 2026 Saudi Airline Website</p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function toggleUpdates() {
+            const updates = document.getElementById('updatesList');
+            updates.style.display = updates.style.display === 'block' ? 'none' : 'block';
+        }
+    </script>
+</body>
+</html>
